@@ -1,0 +1,1 @@
+Hello, this is wiki page for Sprint 2 of Zephyr group 12.
